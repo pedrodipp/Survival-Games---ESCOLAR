@@ -1,0 +1,18 @@
+name: SG
+version: 1.0
+main: dev.pedrodipp.sg.Main
+author: pedrodipp
+description: Plugin de Survival Games escolar leve para 1.8.8
+commands:
+  sg:
+    description: Comando principal do Survival Games
+    usage: /sg <ajuda|setlobby|setcentro|setpedestal|iniciar|parar|reload>
+    permission: sg.admin
+  admin:
+    description: Alterna o modo de supervisao/admin
+    usage: /admin
+    permission: sg.admin
+  gm:
+    description: Altera o gamemode
+    usage: /gm <1|0>
+    permission: sg.admin

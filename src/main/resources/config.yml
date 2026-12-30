@@ -1,0 +1,38 @@
+configuracoes:
+  servidor-lobby: "LOBBY"
+  tempo-contagem-pedestais: 10
+  tempo-invencibilidade: 20
+  tempo-maximo-segundos: 480
+  minimo-jogadores: 2
+  maximo-pedestais: 24
+
+borda:
+  tamanho-inicial: 200
+  tamanho-final: 20
+  tempo-iniciar-encolhimento: 180
+  duracao-encolhimento: 240
+
+loot-baus:
+  minimo-itens: 3
+  maximo-itens: 6
+  itens:
+    - "WOOD_SWORD:1:45"
+    - "STONE_SWORD:1:25"
+    - "IRON_SWORD:1:10"
+    - "BOW:1:20"
+    - "ARROW:5:30"
+    - "LEATHER_HELMET:1:35"
+    - "LEATHER_CHESTPLATE:1:30"
+    - "LEATHER_LEGGINGS:1:30"
+    - "LEATHER_BOOTS:1:35"
+    - "CHAINMAIL_CHESTPLATE:1:15"
+    - "IRON_BOOTS:1:15"
+    - "APPLE:2:45"
+    - "COOKED_BEEF:3:35"
+    - "BREAD:3:40"
+    - "GOLDEN_APPLE:1:8"
+
+locais:
+  lobby: ""
+  centro: ""
+  pedestais: {}
